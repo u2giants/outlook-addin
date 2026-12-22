@@ -4,6 +4,8 @@ The complete document index is [`docs/INDEX.md`](docs/INDEX.md), generated from 
 
 This file is a router: it routes, it does not contain. Detail lives under [`docs/`](docs/INDEX.md).
 
+**Ask staff only in a shared group chat (owner rule, 2026-12-22).** An AI never messages a staff member privately. It asks in the Teams group with that person, Albert and Albert's Claude, named `<Name>+Claude+Albert`. This grants no permission to send. [Full rule](https://github.com/popcre/shared-db/blob/main/docs/business-rules/company-operations-and-systems-of-record.md#ops-10-ai-asks-staff-only-in-a-shared-group-chat).
+
 ## Project summary
 
 A classic Outlook (Windows) COM add-in, written in C# for .NET Framework 4.8, that replaces the per-PC VBA macros kept in `legacy-vba/`. Albert Hazan (owner, POP Creations) and his PCs use it. It adds Remove Pictures and Remove Attachments to a POP Tools group on the Home tab, puts the Retention commands on a separate POP Tools tab, and stamps a Retention column on new, changed and sent mail. It installs once per PC, per user, without admin rights, and then updates itself from a shared Dropbox folder. Classic Outlook only: not "new Outlook", Mac or web.
